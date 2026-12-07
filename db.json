@@ -1,12 +1,12 @@
 {
   "v": 1,
   "db_id": "misterstation_sinden_cores",
-  "timestamp": 1795534936,
+  "timestamp": 1796660994,
   "files": {
-    "_LightGun/Atari7800-Sinden_20261121.rbf": {
-      "hash": "a88f2aba05789b3b890aa815272bcb0d",
-      "size": 4329872,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/Atari7800-Sinden_20261121-0dc8ad2/Atari7800-Sinden_20261121.rbf",
+    "_LightGun/Atari7800-Sinden_20261207.rbf": {
+      "hash": "d3948b1aac6e133fa3e03c3c38013848",
+      "size": 4350612,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/Atari7800-Sinden_20261207-7bd1fde/Atari7800-Sinden_20261207.rbf",
       "tags": [
         9,
         2,
@@ -88,10 +88,10 @@
         "nes_sinden_core"
       ]
     },
-    "_LightGun/PSX-Sinden_20261124.rbf": {
-      "hash": "df7ecb7afb4e211be7fc81528eb82a59",
-      "size": 4360532,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX-Sinden_20261124-4708b47/PSX-Sinden_20261124.rbf",
+    "_LightGun/PSX-Sinden_20261207.rbf": {
+      "hash": "1c09d22670dcf1a73f3b487fc292df98",
+      "size": 4420276,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX-Sinden_20261207-94c0dec/PSX-Sinden_20261207.rbf",
       "tags": [
         10,
         2,
@@ -103,10 +103,10 @@
         "psx_sinden_core"
       ]
     },
-    "_LightGun/PSX_DualSDRAM-Sinden_20261124.rbf": {
-      "hash": "bdabac9ff7be5446c8380d1498f00809",
-      "size": 4355160,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX_DualSDRAM-Sinden_20261124-4708b47/PSX_DualSDRAM-Sinden_20261124.rbf",
+    "_LightGun/PSX_DualSDRAM-Sinden_20261207.rbf": {
+      "hash": "927a963a513fa3e129b222bac0f30bd7",
+      "size": 4347548,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX_DualSDRAM-Sinden_20261207-94c0dec/PSX_DualSDRAM-Sinden_20261207.rbf",
       "tags": [
         10,
         2,
