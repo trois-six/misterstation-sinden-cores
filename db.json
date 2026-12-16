@@ -1,7 +1,7 @@
 {
   "v": 1,
   "db_id": "misterstation_sinden_cores",
-  "timestamp": 1796660994,
+  "timestamp": 1797383063,
   "files": {
     "_LightGun/Atari7800-Sinden_20261207.rbf": {
       "hash": "d3948b1aac6e133fa3e03c3c38013848",
@@ -60,10 +60,10 @@
         "megacd_sinden_core"
       ]
     },
-    "_LightGun/MegaDrive-Sinden_20261124.rbf": {
-      "hash": "ba17728c7d5a2a5e2e1d7812118474c9",
-      "size": 4311276,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/MegaDrive-Sinden_20261124-1b3f21f/MegaDrive-Sinden_20261124.rbf",
+    "_LightGun/MegaDrive-Sinden_20261216.rbf": {
+      "hash": "b0a900721ca3a98618d8d28b4add266b",
+      "size": 4312168,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/MegaDrive-Sinden_20261216-c6efd16/MegaDrive-Sinden_20261216.rbf",
       "tags": [
         5,
         2,
@@ -132,10 +132,10 @@
         "sms_sinden_core"
       ]
     },
-    "_LightGun/SNES-Sinden_20261121.rbf": {
-      "hash": "df58d7f76f442e37b5e0e8f4f65d3359",
-      "size": 4436692,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/SNES-Sinden_20261121-3ac236a/SNES-Sinden_20261121.rbf",
+    "_LightGun/SNES-Sinden_20261216.rbf": {
+      "hash": "cd8471a1c0bbf0ac4cc72e2b8b5cb35c",
+      "size": 4441628,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/SNES-Sinden_20261216-6c1177d/SNES-Sinden_20261216.rbf",
       "tags": [
         4,
         2,
