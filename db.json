@@ -1,7 +1,7 @@
 {
   "v": 1,
   "db_id": "misterstation_sinden_cores",
-  "timestamp": 1797383063,
+  "timestamp": 1797592840,
   "files": {
     "_LightGun/Atari7800-Sinden_20261207.rbf": {
       "hash": "d3948b1aac6e133fa3e03c3c38013848",
@@ -88,10 +88,10 @@
         "nes_sinden_core"
       ]
     },
-    "_LightGun/PSX-Sinden_20261207.rbf": {
-      "hash": "1c09d22670dcf1a73f3b487fc292df98",
-      "size": 4420276,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX-Sinden_20261207-94c0dec/PSX-Sinden_20261207.rbf",
+    "_LightGun/PSX-Sinden_20261218.rbf": {
+      "hash": "c390206e18ee67ce225d3cf2612d2e12",
+      "size": 4345344,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX-Sinden_20261218-a6da93c/PSX-Sinden_20261218.rbf",
       "tags": [
         10,
         2,
@@ -103,10 +103,10 @@
         "psx_sinden_core"
       ]
     },
-    "_LightGun/PSX_DualSDRAM-Sinden_20261207.rbf": {
-      "hash": "927a963a513fa3e129b222bac0f30bd7",
-      "size": 4347548,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX_DualSDRAM-Sinden_20261207-94c0dec/PSX_DualSDRAM-Sinden_20261207.rbf",
+    "_LightGun/PSX_DualSDRAM-Sinden_20261218.rbf": {
+      "hash": "c2971ab067b4a88819a707fa5e1ae98c",
+      "size": 4393064,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX_DualSDRAM-Sinden_20261218-a6da93c/PSX_DualSDRAM-Sinden_20261218.rbf",
       "tags": [
         10,
         2,
@@ -132,10 +132,10 @@
         "sms_sinden_core"
       ]
     },
-    "_LightGun/SNES-Sinden_20261216.rbf": {
-      "hash": "cd8471a1c0bbf0ac4cc72e2b8b5cb35c",
-      "size": 4441628,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/SNES-Sinden_20261216-6c1177d/SNES-Sinden_20261216.rbf",
+    "_LightGun/SNES-Sinden_20261218.rbf": {
+      "hash": "8489143b52b9b0ffbabc3a943be77c78",
+      "size": 4444968,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/SNES-Sinden_20261218-03fd652/SNES-Sinden_20261218.rbf",
       "tags": [
         4,
         2,
