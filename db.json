@@ -1,7 +1,7 @@
 {
   "v": 1,
   "db_id": "misterstation_sinden_cores",
-  "timestamp": 1797592840,
+  "timestamp": 1798201212,
   "files": {
     "_LightGun/Atari7800-Sinden_20261207.rbf": {
       "hash": "d3948b1aac6e133fa3e03c3c38013848",
@@ -74,10 +74,10 @@
         "megadrive_sinden_core"
       ]
     },
-    "_LightGun/NES-Sinden_20261121.rbf": {
-      "hash": "f72f59aa8a0e56eb0cdb280718e05b53",
-      "size": 3362128,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/NES-Sinden_20261121-cf7fe6c/NES-Sinden_20261121.rbf",
+    "_LightGun/NES-Sinden_20261225.rbf": {
+      "hash": "96985f89a2cd5059470da07a45459ee4",
+      "size": 3440956,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/NES-Sinden_20261225-ea77728/NES-Sinden_20261225.rbf",
       "tags": [
         1,
         2,
@@ -88,10 +88,10 @@
         "nes_sinden_core"
       ]
     },
-    "_LightGun/PSX-Sinden_20261218.rbf": {
-      "hash": "c390206e18ee67ce225d3cf2612d2e12",
-      "size": 4345344,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX-Sinden_20261218-a6da93c/PSX-Sinden_20261218.rbf",
+    "_LightGun/PSX-Sinden_20261225.rbf": {
+      "hash": "b075ef822e258791bc4e4273043c7a94",
+      "size": 4385316,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX-Sinden_20261225-63e2dd6/PSX-Sinden_20261225.rbf",
       "tags": [
         10,
         2,
@@ -103,10 +103,10 @@
         "psx_sinden_core"
       ]
     },
-    "_LightGun/PSX_DualSDRAM-Sinden_20261218.rbf": {
-      "hash": "c2971ab067b4a88819a707fa5e1ae98c",
-      "size": 4393064,
-      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX_DualSDRAM-Sinden_20261218-a6da93c/PSX_DualSDRAM-Sinden_20261218.rbf",
+    "_LightGun/PSX_DualSDRAM-Sinden_20261225.rbf": {
+      "hash": "f556f049b9fbec5a2fc77a251ea3512f",
+      "size": 4383012,
+      "url": "https://github.com/trois-six/misterstation-sinden-cores/releases/download/PSX_DualSDRAM-Sinden_20261225-63e2dd6/PSX_DualSDRAM-Sinden_20261225.rbf",
       "tags": [
         10,
         2,
